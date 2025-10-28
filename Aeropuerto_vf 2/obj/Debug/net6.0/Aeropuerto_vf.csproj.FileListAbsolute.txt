@@ -1,0 +1,15 @@
+C:\Users\Rapha\OneDrive\Documents\ESILV\POO\Aeropuerto_vf\bin\Debug\net6.0\Aeropuerto_vf.exe
+C:\Users\Rapha\OneDrive\Documents\ESILV\POO\Aeropuerto_vf\bin\Debug\net6.0\Aeropuerto_vf.deps.json
+C:\Users\Rapha\OneDrive\Documents\ESILV\POO\Aeropuerto_vf\bin\Debug\net6.0\Aeropuerto_vf.runtimeconfig.json
+C:\Users\Rapha\OneDrive\Documents\ESILV\POO\Aeropuerto_vf\bin\Debug\net6.0\Aeropuerto_vf.dll
+C:\Users\Rapha\OneDrive\Documents\ESILV\POO\Aeropuerto_vf\bin\Debug\net6.0\Aeropuerto_vf.pdb
+C:\Users\Rapha\OneDrive\Documents\ESILV\POO\Aeropuerto_vf\obj\Debug\net6.0\Aeropuerto_vf.csproj.AssemblyReference.cache
+C:\Users\Rapha\OneDrive\Documents\ESILV\POO\Aeropuerto_vf\obj\Debug\net6.0\Aeropuerto_vf.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rapha\OneDrive\Documents\ESILV\POO\Aeropuerto_vf\obj\Debug\net6.0\Aeropuerto_vf.AssemblyInfoInputs.cache
+C:\Users\Rapha\OneDrive\Documents\ESILV\POO\Aeropuerto_vf\obj\Debug\net6.0\Aeropuerto_vf.AssemblyInfo.cs
+C:\Users\Rapha\OneDrive\Documents\ESILV\POO\Aeropuerto_vf\obj\Debug\net6.0\Aeropuerto_vf.csproj.CoreCompileInputs.cache
+C:\Users\Rapha\OneDrive\Documents\ESILV\POO\Aeropuerto_vf\obj\Debug\net6.0\Aeropuerto_vf.dll
+C:\Users\Rapha\OneDrive\Documents\ESILV\POO\Aeropuerto_vf\obj\Debug\net6.0\refint\Aeropuerto_vf.dll
+C:\Users\Rapha\OneDrive\Documents\ESILV\POO\Aeropuerto_vf\obj\Debug\net6.0\Aeropuerto_vf.pdb
+C:\Users\Rapha\OneDrive\Documents\ESILV\POO\Aeropuerto_vf\obj\Debug\net6.0\Aeropuerto_vf.genruntimeconfig.cache
+C:\Users\Rapha\OneDrive\Documents\ESILV\POO\Aeropuerto_vf\obj\Debug\net6.0\ref\Aeropuerto_vf.dll

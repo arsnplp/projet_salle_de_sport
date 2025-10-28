@@ -1,0 +1,71 @@
+Groupe: 
+Arsene Lecoq 
+Raphaël Waflard 
+
+Sujet:
+Aeroport 
+repertoire de tous les vols
+avec des informations sur chacun des vols
+possiblites pour les personnes abilités d'ajouter des vols 
+
+
+POO Def:
+
+(1)- Avion
+
+attributs :
+marque
+modele
+immatriculation
+numero de vol
+nombre de passager (eco,busi,first)
+cout du vol / ou / cout de fabrication
+anne de mise en service (utilise le DateTime)
+nombre d'heure moteur  
+
+(2)- Piste
+
+attributs :
+orientation
+taille
+heliport
+avion pris en charge
+heure de decollage
+
+(3)- Compagnie Aérienne
+
+attributs :
+nom
+date de creation
+chiffre d'affaire
+nombre d'avion
+nombre de pilote attitré
+ 
+(4)- Passager
+
+attributs :
+nom
+prenom
+age
+client depuis quelle date
+dernier vol effectuer
+classe (economique,affaire,business)
+siege reservé
+
+(5)- vol
+
+attributs :
+
+Compagnie_aerienne
+passager
+avion
+heure de depart
+ville de depart 
+ville d'arrivée 
+
+
+
+
+
+
+

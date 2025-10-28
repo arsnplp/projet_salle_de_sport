@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "fAZf7gcn2sa1cCfpRIf6Jt12J/8bLJNifzCEnfERcZhLqzPPXgNKKY88r/QUnMW79LtEI9t1B5Nth0rAWMs/xQ==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Rapha\\OneDrive\\Documents\\ESILV\\POO\\bitmap2\\bitmap2.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Rapha\\.nuget\\packages\\microsoft.win32.systemevents\\7.0.0\\microsoft.win32.systemevents.7.0.0.nupkg.sha512",
+    "C:\\Users\\Rapha\\.nuget\\packages\\system.drawing.common\\7.0.0\\system.drawing.common.7.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
